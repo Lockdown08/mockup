@@ -1,0 +1,42 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Plus Jakarta Sans", "Inter", ui-sans-serif, system-ui, sans-serif;
+  --color-primary: #ff7e67; /* Coral/Pink from image */
+  --color-secondary: #facc15; /* Gold for badges */
+  --color-background: #0a0a0a; /* Deep black */
+  --color-surface: #1a1a1a; /* Dark grey for cards */
+  --color-accent: #262626; /* Slightly lighter grey */
+}
+
+@layer base {
+  body {
+    @apply bg-background text-white font-sans antialiased;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display font-bold;
+  }
+}
+
+.glass {
+  @apply bg-white/5 backdrop-blur-xl border border-white/10;
+}
+
+.mobile-nav-blur {
+  @apply bg-black/80 backdrop-blur-lg border-t border-white/5;
+}
+
+.kinetic-curator {
+  @apply transition-all duration-300 ease-in-out active:scale-95;
+}
+
+.no-line {
+  @apply border-none shadow-none;
+}
+
+::-webkit-scrollbar {
+  display: none;
+}
+

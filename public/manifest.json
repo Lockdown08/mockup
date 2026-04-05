@@ -1,0 +1,21 @@
+{
+  "name": "The South African Pulse",
+  "short_name": "SA Pulse",
+  "description": "An event discovery and ticketing platform for South Africa.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f9f5ff",
+  "theme_color": "#3b51be",
+  "icons": [
+    {
+      "src": "https://picsum.photos/seed/pulse/192/192",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://picsum.photos/seed/pulse/512/512",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
